@@ -1,0 +1,14 @@
+{
+  "name": "com.hqrevived.mirror",
+  "version": "96.11.6",
+  "displayName": "Mirror (HeroQuest Revived repackage)",
+  "description": "Mirror v96.11.6, unmodified, repackaged for UPM with only the parts HeroQuest Revived's player builds use.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MirrorNetworking/Mirror.git",
+    "tag": "v96.11.6",
+    "revision": "ff17fbdad17dd9229a9fb1e1ffd7ee58ce33e1f8"
+  }
+}
